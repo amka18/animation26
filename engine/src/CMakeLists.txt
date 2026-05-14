@@ -1,0 +1,7 @@
+add_subdirectory(game)
+add_subdirectory(core)
+add_subdirectory(render_core)
+add_subdirectory(render_system)
+add_subdirectory(imgui_module)
+add_subdirectory(scene_manager)
+add_subdirectory(animation_system)
